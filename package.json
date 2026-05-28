@@ -1,0 +1,1 @@
+{"name": "doubao-api", "version": "3.0.0", "description": "豆包去水印API服务", "main": "index.js", "scripts": {"start": "node index.js", "dev": "node index.js"}, "dependencies": {"express": "^4.18.2"}, "engines": {"node": ">=18.0.0"}}
